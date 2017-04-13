@@ -1,20 +1,20 @@
 Herzlich willkommen im Skill-Tree des Schergenbernd! Die Mods haben die Level Ups ausgewertet und neben den langweiligen Ultis (wie der Filterung von Spam-Nachrichten) auf folgende Fertigkeiten Talentpunkte gesetzt:
 
-| *===== Zeit, Ränge und Punkte =====* | | 
+| *Zeit, Ränge und Punkte* | | 
 | =!points= | Zeigt an, wieviele Punkte ein User gesammelt hat. |
 | =!time= | Zeigt an, wie lange ein User den Stream schon insgesamt gesehen hat. |
 | =!rank= | Zeigt an, welchen Rang ein User besitzt. |
 | =!gift [user] [amount]= | Schenkt eine gewisse Menge Punkte einem User. |
 | | |
 | | |
-| *===== Treppchen =====* | |
+| *Treppchen* | |
 | =!top= | Zeigt die fünf User mit den meisten Punkten an. Die Anzahl der berücksichtigten User kann mit =!topamount= geändert werden. |
 | =!toptime= | Zeigt die fünf User mit der meisten Zuschau-Zeit an. Die Anzahl der User kann mit =!toptimeamount= geändert werden.|
 | =!topamount= | Legt fest, wieviele User bei =!top= berücksichtigt werden. [mod only] |
 | =!toptimeamount= | Legt fest, wieviele User bei =!toptime= berücksichtigt werden. [mod only] |
 | | |
 | | |
-| *===== Streaming-Informationen =====* | |
+| *Streaming-Informationen* | |
 | =!game= | Zeigt das aktuelle Spiel an und die Zeit, wie lange der Stream schon online. |
 | =!title= | Zeigt den aktuellen Titel an und die Zeit, wie lange der Stream schon online ist. |
 | =!playtime= | Zeigt an, wie lange das aktuelle Spiel schon gespielt wird. |
@@ -23,7 +23,7 @@ Herzlich willkommen im Skill-Tree des Schergenbernd! Die Mods haben die Level Up
 | =!age [optional (name)]= | Zeigt an, wie lange ein User schon auf Twitch ist. [mod only] |
 | | |
 | | |
-| *===== Umfragen =====* | |
+| *Umfragen* | |
 | =!poll= | Zeigt Informationen über die aktuelle Umfrage an, sofern eine läuft. |
 | =!poll open ["poll question"] ["option1, option2, ..."] [seconds] [min votes]= | Eröffnet eine Umfrage mit beliebig vielen Antwortoptionen, einer Laufzeit in Sekunden und einer Stimmen-Mindestanzahl für die Auswertung. [mod only] |
 | =!vote [option]= | Stimmt für eine Antwortoption ab. |
@@ -31,7 +31,7 @@ Herzlich willkommen im Skill-Tree des Schergenbernd! Die Mods haben die Level Up
 | =!poll results= | Zeigt das Ergebnis der letzten Umfrage. Funktioniert nicht bei noch laufenden Umfragen. |
 | | |
 | | |
-| *===== Wetten =====* | |
+| *Wetten* | |
 | =!bet open ["title"] ["option1, option2, option3"] [minimum bet] [maximum bet] [close timer]= | Eröffnet eine Wette mit beliebig vielen Wettoptionen, vorgegebenen minimalen und maximalen Einsatz und der Laufzeit in Sekunden. [mod only] |
 | =!bet close ["winning option"]= | Beendet eine Wette unter Angabe der tatsächlich eingetretenen Wettoption. [mod only] |
 | =!bet gain [percent]= | Legt fest, wieviel Prozent des Pots User beim Gewinnen ausgezahlt bekommen. [mod only] | 
@@ -39,7 +39,7 @@ Herzlich willkommen im Skill-Tree des Schergenbernd! Die Mods haben die Level Up
 | =!bet [amount] [option]= | Platziert einen Wetteinsatz. Die Option muss mit der zugehörigen Nummer angegeben werden. |
 | | |
 | | |
-| *===== Todes-Counter =====* | |
+| *Todes-Counter* | |
 | =!deathctr= | Zeigt die erlittenen Tode im aktuellen Spiel an. |
 | =!deathctr reset= | Setzt den Todes-Counter für das aktuelle Spiel zurück. |
 | =!deathctr set [number]= | Legt die Zahl des Todes-Counters für das aktuelle Spiel fest. |
