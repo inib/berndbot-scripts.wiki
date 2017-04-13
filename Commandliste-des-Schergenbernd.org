@@ -1,0 +1,54 @@
+Herzlich willkommen im Skill-Tree des Schergenbernd! Die Mods haben die Level Ups ausgewertet und neben den langweiligen Ultis (wie der Filterung von Spam-Nachrichten) auf folgende Fertigkeiten Talentpunkte gesetzt:
+
+| *===== Zeit, Ränge und Punkte =====* | | 
+| =!points= | Zeigt an, wieviele Punkte ein User gesammelt hat. |
+| =!time= | Zeigt an, wie lange ein User den Stream schon insgesamt gesehen hat. |
+| =!rank= | Zeigt an, welchen Rang ein User besitzt. |
+| =!gift [user] [amount]= | Schenkt eine gewisse Menge Punkte einem User. |
+| | |
+| | |
+| *===== Treppchen =====* | |
+| =!top= | Zeigt die fünf User mit den meisten Punkten an. Die Anzahl der berücksichtigten User kann mit =!topamount= geändert werden. |
+| =!toptime= | Zeigt die fünf User mit der meisten Zuschau-Zeit an. Die Anzahl der User kann mit =!toptimeamount= geändert werden.|
+| =!topamount= | Legt fest, wieviele User bei =!top= berücksichtigt werden. [mod only] |
+| =!toptimeamount= | Legt fest, wieviele User bei =!toptime= berücksichtigt werden. [mod only] |
+| | |
+| | |
+| *===== Streaming-Informationen =====* | |
+| =!game= | Zeigt das aktuelle Spiel an und die Zeit, wie lange der Stream schon online. |
+| =!title= | Zeigt den aktuellen Titel an und die Zeit, wie lange der Stream schon online ist. |
+| =!playtime= | Zeigt an, wie lange das aktuelle Spiel schon gespielt wird. |
+| =!uptime= | Zeigt an, wie lange der Stream schon online ist. |
+| =!followage [optional (name)] [optional (channel)]= | Zeigt an, wie lange ein User einem Stream schon folgt. [mod only] |
+| =!age [optional (name)]= | Zeigt an, wie lange ein User schon auf Twitch ist. [mod only] |
+| | |
+| | |
+| *===== Umfragen =====* | |
+| =!poll= | Zeigt Informationen über die aktuelle Umfrage an, sofern eine läuft. |
+| =!poll open ["poll question"] ["option1, option2, ..."] [seconds] [min votes]= | Eröffnet eine Umfrage mit beliebig vielen Antwortoptionen, einer Laufzeit in Sekunden und einer Stimmen-Mindestanzahl für die Auswertung. [mod only] |
+| =!vote [option]= | Stimmt für eine Antwortoption ab. |
+| =!poll close= | Beendet eine Umfrage und zählt die Stimmen aus. [mod only] |
+| =!poll results= | Zeigt das Ergebnis der letzten Umfrage. Funktioniert nicht bei noch laufenden Umfragen. |
+| | |
+| | |
+| *===== Wetten =====* | |
+| =!bet open ["title"] ["option1, option2, option3"] [minimum bet] [maximum bet] [close timer]= | Eröffnet eine Wette mit beliebig vielen Wettoptionen, vorgegebenen minimalen und maximalen Einsatz und der Laufzeit in Sekunden. [mod only] |
+| =!bet close ["winning option"]= | Beendet eine Wette unter Angabe der tatsächlich eingetretenen Wettoption. [mod only] |
+| =!bet gain [percent]= | Legt fest, wieviel Prozent des Pots User beim Gewinnen ausgezahlt bekommen. [mod only] | 
+| =!bet lookup [date]= | Zeigt die Wetten an dem angegebenen Datum an. Wurden mehrere Wetten an diesem Tag eröffnet, muss eine Nummer mit "_#" angefügt werden. |
+| =!bet [amount] [option]= | Platziert einen Wetteinsatz. Die Option muss mit der zugehörigen Nummer angegeben werden. |
+| | |
+| | |
+| *===== Todes-Counter =====* | |
+| =!deathctr= | Zeigt die erlittenen Tode im aktuellen Spiel an. |
+| =!deathctr reset= | Setzt den Todes-Counter für das aktuelle Spiel zurück. |
+| =!deathctr set [number]= | Legt die Zahl des Todes-Counters für das aktuelle Spiel fest. |
+| =!deathctr add|incr|+= | Erhöht den Todes-Counter für das aktuelle Spiel um 1. |
+| =!deathctr sub|decr|-= | Zieht 1 vom Todes-Counter des aktuellen Spiels ab. |
+
+Es gibt noch mehr Befehle, allerdings haben wir nicht alle Module davon aktiviert bzw. es ist nur langweiliges Mod-Einstell-Gedöhns :)
+
+Kommt noch dokumentiert, aber vlagun hat nach der Arbeit gerade keinen Bock:
+- eigene Befehle
+- Überblick über Usergruppen
+- Überblick über Ranks
