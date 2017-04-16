@@ -17,6 +17,7 @@ Herzlich willkommen im Skill-Tree des Schergenbernd! Die Mods haben die Level Up
 | *Streaming-Informationen* | |
 | =!game= | Zeigt das aktuelle Spiel an und die Zeit, wie lange der Stream schon online. |
 | =!title= | Zeigt den aktuellen Titel an und die Zeit, wie lange der Stream schon online ist. |
+| =!commands | Zeigt die aktuellen benutzerdefinierten Befehle an. |
 | =!playtime= | Zeigt an, wie lange das aktuelle Spiel schon gespielt wird. |
 | =!uptime= | Zeigt an, wie lange der Stream schon online ist. |
 | =!followage [optional (name)] [optional (channel)]= | Zeigt an, wie lange ein User einem Stream schon folgt. [mod only] |
@@ -39,16 +40,63 @@ Herzlich willkommen im Skill-Tree des Schergenbernd! Die Mods haben die Level Up
 | =!bet [amount] [option]= | Platziert einen Wetteinsatz. Die Option muss mit der zugehörigen Nummer angegeben werden. |
 | | |
 | | |
+| *Auktionen* | |
+| =!auction open [bid intervall] [minimum bid] [close timer]= | Eröffnet eine Auktion mit einer Laufzeit, einem Mindestgebot und mit einem Wert, in dem die Gebote schrittweise abgegeben werden können. |
+| =!bid [bid amount]= | Setzt ein Gebot. |
+| =!auction close= | Beendet die laufende Auktion und gibt den Höchstbietenden aus. |
+| | |
+| | |
 | *Todes-Counter* | |
 | =!deathctr= | Zeigt die erlittenen Tode im aktuellen Spiel an. |
 | =!deathctr reset= | Setzt den Todes-Counter für das aktuelle Spiel zurück. |
 | =!deathctr set [number]= | Legt die Zahl des Todes-Counters für das aktuelle Spiel fest. |
 | =!deathctr add|incr|+= | Erhöht den Todes-Counter für das aktuelle Spiel um 1. |
 | =!deathctr sub|decr|-= | Zieht 1 vom Todes-Counter des aktuellen Spiels ab. |
+| | |
+| | |
+| *Benutzerdefinierte Befehle* | |
+| =!andy= | https://www.twitch.tv/pheazer |
+| =!befehle= | https://github.com/inib/berndbot-scripts/wiki/Commandliste-des-Schergenbernd (Der Link zu der Commandliste hier. |
+| =!bier [user]= | Nach deutschem Reinheitsgebot gebraut und spritzig prickelnd im Bauchnabel kommt ein schäumendes Bier auf den Tisch vor [user]. Ihr schuldet dem Barkeeper schon [count] Bier! ([count] steht für die Anzahl der bisherigen Aufrufe des Befehls.) |
+| =!blot [user]= | /me verbrennt [user] mit der heißesten Flamme seines Atems. (Wenn kein User angegeben wird, wird der Unfähigkeit halber selbst geblotet!) [mod only] |
+| =!discord= | https://discord.gg/huvZ5cs (Der Invite-Link zu unserem Discord-Server.)
+| =!duschen [user]= | @Firlefranz geht duschen. Guck weg [user] |
+| =!ende [user]= | @Firlefranz [user] meint, die Folge ist vorbei! |
+| =!fritz= | https://www.youtube.com/user/GrummelFritz |
+| =!hilfe= | Wenn der Bot nicht antwortet, flüstere ihn mal selbst an oder followe ihm, bis Twitch den Bot gewhitelistet hat. :) |
+| =!immun [user]= | /me weigert sich [user] zu verbrennen und verzieht sich schnaubend wieder in seine Ecke. |
+| =!kekse= | Duftende Leckereien zieht der Bot aus dem Ofen. Hier gibt es Vanillekipferl, Bartkekse, Mandelkekse, Fritzchen, Kokosmakronen und Schokoladenplätzchen. Greift zu solange noch etwas da ist!
+| =!liebe [user]= | [user] ist ein famoses Fert und spendet einen Sack voll Liebe an alle. |
+| =!prost= | Prost! |
+| =!social= | ▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬ https://www.youtube.com/FirlefranzLP ■ https://twitter.com/FirlefranzLP ■ https://www.facebook.com/FirlefranzLP ■ http://steamcommunity.com/groups/Firlefranz ■ |
+| =!spende= | https://www.tipeeestream.com/firlefranz/donation (Der Link |
+| =!spritze= | INS HERZ™! x [count] ([count]|
+| =!win= | https://clips.twitch.tv/ProductiveViscousPidgeonBloodTrail (Der Link zum grandiosen Sieg von Franz in PUBG.) |
+| =!links= | Alias von =!social=. |
+| =!sozial= | Alias von =!social=. |
+| =!tot= | Alias von =!deathctr add= (Zählt den Todes-Counter um 1 hoch.) |
 
 Es gibt noch mehr Befehle, allerdings haben wir nicht alle Module davon aktiviert bzw. es ist nur langweiliges Mod-Einstell-Gedöhns :)
 
-Kommt noch dokumentiert, aber vlagun hat nach der Arbeit gerade keinen Bock:
-- eigene Befehle
-- Überblick über Usergruppen
-- Überblick über Ranks
+* Berechtigungsgruppen
+Die eigene Gruppe kann mit =!group= angezeigt werden und alle Gruppen mit =!groups=.
+
+- Gruppe 0: Caster
+- Gruppe 1: Administrator
+- Gruppe 2: Moderator
+- Gruppe 3: Subscriber
+- Gruppe 4: Donator
+- Gruppe 5: Hoster
+- Gruppe 6: Regular
+- Gruppe 7: Viewer
+
+* Überblick über Ranks
+Die Ränge werden ausschließlich nach der Zeit im Stream festgelegt. Chatnachrichten und Zeit im Chat, wenn der Stream offline ist, werden nicht berücksichtigt. 
+
+- 5h: Wat is dat denn?
+- 10h: Bernd
+- 30h: Zuschauerino
+- 55h: Cooles Kind
+- 100h: Raketenauto
+- 150h: Fritz
+- 200h: Aileen
