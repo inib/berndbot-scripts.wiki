@@ -69,8 +69,8 @@ Herzlich willkommen im Skill-Tree des Schergenbernd! Die Mods haben die Level Up
 | =!liebe [user]= | [user] ist ein famoses Fert und spendet einen Sack voll Liebe an alle. |
 | =!prost= | Prost! |
 | =!social= | ▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬ https://www.youtube.com/FirlefranzLP ■ https://twitter.com/FirlefranzLP ■ https://www.facebook.com/FirlefranzLP ■ http://steamcommunity.com/groups/Firlefranz ■ |
-| =!spende= | https://www.tipeeestream.com/firlefranz/donation (Der Link |
-| =!spritze= | INS HERZ™! x [count] ([count]|
+| =!spende= | https://www.tipeeestream.com/firlefranz/donation (Der Link, um Franz' Youtube-Money ähh Twitch-Money aufzubessern.) |
+| =!spritze= | INS HERZ™! x [count] ([count] steht für die Anzahl der bisherigen Aufrufe des Befehls.)|
 | =!win= | https://clips.twitch.tv/ProductiveViscousPidgeonBloodTrail (Der Link zum grandiosen Sieg von Franz in PUBG.) |
 | =!links= | Alias von =!social=. |
 | =!sozial= | Alias von =!social=. |
